@@ -6,13 +6,13 @@ Toolchain (matches the official FabricMC/fabric-example-mod `1.21.11` branch; bu
 
 ## Build
     ./gradlew build        (Windows: gradlew.bat build)
-Output: `build/libs/nyx-client-0.1.0.jar` (not the `-sources` jar). First run downloads Gradle, Minecraft and mappings.
+Output: `build/libs/nyx-client-0.3.0.jar` (not the `-sources` jar). First run downloads Gradle, Minecraft and mappings.
 Dev run: `./gradlew runClient`.
 
 ## Install
 Fabric Loader 0.20.1+ for 1.21.11, then put the jar and Fabric API (0.141.7+1.21.11 or newer for 1.21.11) in `.minecraft/mods/`.
 
 ## Use
-RIGHT SHIFT opens the ClickGUI. Left-click toggles a module, right-click expands its settings (or collapses a window header).
+RIGHT SHIFT opens the ClickGUI. See MODULES.md for every module and its settings.
 Drag headers to move, drag the bottom-right corner to resize, mouse wheel scrolls. Bind row: click, press a key (ESC/Backspace clears).
 Config: `.minecraft/config/nyx/default.json`.

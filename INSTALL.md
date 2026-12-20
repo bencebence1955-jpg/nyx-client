@@ -8,12 +8,12 @@
    from inside the `nyx` folder (including the hidden `.github` folder), and click "Commit changes".
 3. Open the repository's "Actions" tab. The "Build Nyx jar" job starts by itself (about 3-6 minutes).
 4. When it shows a green check, open it and download `nyx-client-jar` at the bottom ("Artifacts").
-   Unzip it: inside is `nyx-client-0.1.0.jar`.
+   Unzip it: inside is `nyx-client-0.3.0.jar`.
    If the job is red, open it, copy the red error text and send it to me - I'll fix the code.
 
 ### Way B: build on your PC
 Install Java 21 (https://adoptium.net/temurin/releases/?version=21), then double-click `build.bat`
-(Windows) or run `./build.sh` (Mac/Linux). The jar appears in `build/libs/nyx-client-0.1.0.jar`.
+(Windows) or run `./build.sh` (Mac/Linux). The jar appears in `build/libs/nyx-client-0.3.0.jar`.
 
 ## Step 2 - Install Fabric (once)
 1. Download the Fabric installer from https://fabricmc.net/use/installer/
@@ -21,7 +21,7 @@ Install Java 21 (https://adoptium.net/temurin/releases/?version=21), then double
 
 ## Step 3 - Add the mods
 Open your mods folder (Win+R, type `%appdata%\.minecraft\mods`; create it if missing) and put in BOTH:
-- `nyx-client-0.1.0.jar`
+- `nyx-client-0.3.0.jar`
 - Fabric API for 1.21.11 (version 0.141.7 or newer) from https://modrinth.com/mod/fabric-api
 
 ## Step 4 - Play
